@@ -8,7 +8,7 @@
 ![GitHub Issues](https://img.shields.io/github/issues/NZK95/ThreadScope?style=flat-square&color=252525)
 ![Platform](https://img.shields.io/badge/platform-Windows-2a2a2a?style=flat-square&logo=windows&logoColor=lightgrey)
 
-<img src="media/images/1.png" width="800"/>
+<img src="docs/images/1.png" width="800"/>
 
 </div>
 
