@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1c1c1c,100:4c8dff&height=180&section=header&text=ThreadScope&fontColor=ffffff&fontSize=48&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=4C8DFF&center=true&vCenter=true&width=600&lines=See+what+every+thread+is+doing;Find+who+takes+your+CPU+core;Measure%2C+change%2C+measure+again" alt="ThreadScope"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=36&color=8B8B8B&center=true&vCenter=true&width=400&height=60&repeat=false&lines=ThreadScope" alt="ThreadScope"/>
 
 <p>
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="40" alt="⚡"/>
