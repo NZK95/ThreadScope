@@ -61,6 +61,36 @@ The rule is simple: **measure, change one thing, measure again.**
 ## Function names
 Function names need `dbghelp.dll` and `symsrv.dll` from **Debugging Tools for Windows** (part of the Windows SDK). If ThreadScope cannot find them, it shows a bar where you can choose the file.
 
+## How roles are detected
+**First pass, live.** ThreadScope checks these in order and takes the first match:
+ 
+1. Words in the thread name (`render`, `audio`, `input`, `net`...)
+2. The module the thread started in (GPU driver, audio, network, anti-cheat or overlay)
+3. Four or more threads with the same start address: **Worker**
+4. The oldest thread of the process: **Main**
+5. Almost no CPU time: **Idle**
+ 
+**Second pass, after an ETW recording.** Roles are refined by what threads actually do: how busy they are, who wakes them and whom they wake. The busiest thread becomes **Main/UI**, a thread that exchanges frames with `dwm.exe` becomes **Present**, and there are roles for job workers and for threads woken by GPU, network, audio or disk interrupts.
+ 
+The thread details panel shows why a role was chosen.
+
+## Need to know
+> [!CAUTION]
+> - Some game threads cannot be changed because of access rights, even when ThreadScope runs as administrator. Anti-cheat protection is a common reason.
+>
+> - Some threads show no name or start address. ThreadScope gives them a **role** so you can still tell them apart.
+>
+> - Roles are a guess and can be wrong. Treat them as a hint.
+>
+> - **Always measure performance before and after.** It is easy to break the thread hierarchy the game developer designed, and end up worse than before.
+>
+> - Changes do not survive a game restart, and thread IDs are new on every launch.
+>
+> - Drivers from other vendors (for example NVIDIA) have no public symbols, so their functions show as module + offset.
+>
+> - Ignore threadtuner tab
+>
+
 ## Troubleshooting
 Found a bug? Report it in the [issue tracker](https://github.com/NZK95/ThreadScope/issues).
 
