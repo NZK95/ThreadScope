@@ -8,7 +8,7 @@
 ![GitHub Issues](https://img.shields.io/github/issues/NZK95/ThreadScope?style=flat-square&color=252525)
 ![Platform](https://img.shields.io/badge/platform-Windows-2a2a2a?style=flat-square&logo=windows&logoColor=lightgrey)
 
-<img src="docs/images/1.png" width="800"/>
+<img src="docs/images/4.png" width="800"/>
 
 </div>
 
@@ -25,12 +25,14 @@ Task Manager shows how busy your CPU is, but not **why** a game stutters. **Thre
 - Process tree with priority, affinity, memory, I/O and GPU priority
 - Live thread list: cycles, context switches, wait reasons, guessed thread roles
 - Per-core load, frequency, ISR/DPC and top threads
-- Priority 16-31 to any thread
-- ETW recording: ready latency, wake chains, interrupts by driver
+- Absolute priority 16-31 without a real-time process class 
 - Inspector with a timeline and a full report for one thread
 - Before / after comparison of two recordings
 - Wake graph, starred and renamed threads
 - Dark, AMOLED and light themes
+
+## Download
+Get the latest version from [Releases](https://github.com/NZK95/ThreadScope/releases).
 
 ## Requirements
 - Windows x64
@@ -88,7 +90,7 @@ The thread details panel shows why a role was chosen.
 >
 > - Drivers from other vendors (for example NVIDIA) have no public symbols, so their functions show as module + offset.
 >
-> - Ignore threadtuner tab
+> - The bottom panel generates rules for ThreadTuner, a separate tool. You can hide it in Settings.
 >
 
 ## Troubleshooting
