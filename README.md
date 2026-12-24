@@ -1,6 +1,13 @@
 <div align="center">
 
-<h1>ThreadScope</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1c1c1c,100:4c8dff&height=180&section=header&text=ThreadScope&fontColor=ffffff&fontSize=48&animation=fadeIn" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=4C8DFF&center=true&vCenter=true&width=600&lines=See+what+every+thread+is+doing;Find+who+takes+your+CPU+core;Measure%2C+change%2C+measure+again" alt="ThreadScope"/>
+
+<p>
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="40" alt="⚡"/>
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="40" alt="🚀"/>
+</p>
 
 ![GitHub Last Commit](https://img.shields.io/github/last-commit/NZK95/ThreadScope?style=flat-square&color=2b2b2b)
 [![Downloads](https://img.shields.io/github/downloads/NZK95/ThreadScope/total?style=flat-square&color=3a3a3a)](https://github.com/NZK95/ThreadScope/releases)
